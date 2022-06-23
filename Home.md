@@ -1,21 +1,21 @@
-##Mattermost/Trello Integration
+## Mattermost/Trello Integration
 This application allows you to integrate Trello to your Mattermost instance, letting you know when a new card is created, as well as getting notified about card updates.
 Also, allows the user to create new cards without moving from the Mattermost window.
 
-##Feature Summary
-###Trello to Mattermost Notifications
+## Feature Summary
+### Trello to Mattermost Notifications
 Link your Mattermost channels with the Trello boards you want to see, so you and your team can get notifications about the creation and position update of each card.
 
 ![background_1](static/background/background1.png)
 
-##Manage card creation on Mattermost
+## Manage card creation on Mattermost
 Create new cards from Mattermost (via modal or command), assigning the board and the list to which you want to add the card.
 
 ![background_1](static/background/background2.png)
 
 ![background_1](static/background/background3.png)
 
-##Installation
+## Installation
 ### Requirement
 •	Mattermost instance with the /apps install command enabled. 
 
@@ -27,23 +27,23 @@ Example:
 /apps install http https://mattermost-trello-dev.ancient.mx/manifest.json
 ```
 
-##Configuration
-###Step 1: Install the application in Mattermost
+## Configuration
+### Step 1: Install the application in Mattermost
 Firstly, you need to install the app in your current Mattermost instance (refer to Installation), the /trello command should be available.
 
-###Step 2: Configure Trello workspace
+### Step 2: Configure Trello workspace
 As a super admin role user, execute /trello configure command, which will open a modal were workspace, API key and API token will be asked (https://trello.com/app-key).
 
-###Step 3: Login as a Trello user
+### Step 3: Login as a Trello user
 After configuration has been stablished, command /trello account will be enabled. To be able to access to all commands, you should login to a Trello account and follow the link provided after /trello account login is executed, then, paste in the modal the generated token.
 
-##User Slash Commands
+## User Slash Commands
 Mattermost system user (Administrator)
 /trello configure:  This command will enable all the other commands; it asks the administrator for an API key (which will be used to execute calls to Trello’s API) and a token.
 
 ![background_1](static/background/background4.png)
 
-##Mattermost user
+## Mattermost user
 /trello help: This command will show all current commands available for this application.
 
 ![background_1](static/background/background5.png)
