@@ -11,9 +11,9 @@ Link your Mattermost channels with the Trello boards you want to see, so you and
 ## Manage card creation on Mattermost
 Create new cards from Mattermost (via modal or command), assigning the board and the list to which you want to add the card.
 
-![background_1](static/background/background2.png)
+![background2](https://github.com/development-ancient/mattermost_app_trello/blob/master/static/background/background2.png)
 
-![background_1](static/background/background3.png)
+![background3](https://github.com/development-ancient/mattermost_app_trello/blob/master/static/background/background3.png)
 
 ## Installation
 ### Requirement
@@ -41,38 +41,38 @@ After configuration has been stablished, command /trello account will be enabled
 Mattermost system user (Administrator)
 /trello configure:  This command will enable all the other commands; it asks the administrator for an API key (which will be used to execute calls to Trello’s API) and a token.
 
-![background_1](static/background/background4.png)
+![background4](https://github.com/development-ancient/mattermost_app_trello/blob/master/static/background/background4.png)
 
 ## Mattermost user
 /trello help: This command will show all current commands available for this application.
 
-![background_1](static/background/background5.png)
+![background5](https://github.com/development-ancient/mattermost_app_trello/blob/master/static/background/background5.png)
 
 /trello account login: Will display a new modal were a user token will be needed. It is required before any other action.
 
-![background_1](static/background/background6.png)
-![background_1](static/background/background7.png)
+![background6](https://github.com/development-ancient/mattermost_app_trello/blob/master/static/background/background6.png)
+![background7](https://github.com/development-ancient/mattermost_app_trello/blob/master/static/background/background7.png)
 
 /trello account logout: Will erase current user oauth token.
 
-![background_1](static/background/background8.png)
+![background8](https://github.com/development-ancient/mattermost_app_trello/blob/master/static/background/background8.png)
 
 /trello card create: Allow any user to create a new card in any board they want (boards are listed as they have access to them from Trello). Both, command and modal options are available.
 
-![background_1](static/background/background9.png)
-![background_1](static/background/background10.png)
-![background_1](static/background/background11.png)
+![background9](https://github.com/development-ancient/mattermost_app_trello/blob/master/static/background/background9.png)
+![background10](https://github.com/development-ancient/mattermost_app_trello/blob/master/static/background/background10.png)
+![background11](https://github.com/development-ancient/mattermost_app_trello/blob/master/static/background/background11.png)
 
 /trello subscription add: Creates a new subscription for notifications: choose a board and a channel and get notified of the updates in that board. You can subscribe more than one board per channel.
 
-![background_1](static/background/background12.png)
-![background_1](static/background/background13.png)
-![background_1](static/background/background14.png)
+![background12](https://github.com/development-ancient/mattermost_app_trello/blob/master/static/background/background12.png)
+![background13](https://github.com/development-ancient/mattermost_app_trello/blob/master/static/background/background13.png)
+![background14](https://github.com/development-ancient/mattermost_app_trello/blob/master/static/background/background14.png)
 
 /trello subscription list: Show the list of all subscriptions made in all of your channels.
 
-![background_1](static/background/background15.png)
+![background15](https://github.com/development-ancient/mattermost_app_trello/blob/master/static/background/background15.png)
 
 /trello subscription remove: Will allow you to remove a subscription. No more notifications from that board will be received.
 
-![background_1](static/background/background16.png)
+![background16](https://github.com/development-ancient/mattermost_app_trello/blob/master/static/background/background16.png)
