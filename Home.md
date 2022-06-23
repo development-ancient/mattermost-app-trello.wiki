@@ -6,7 +6,7 @@ Also, allows the user to create new cards without moving from the Mattermost win
 ### Trello to Mattermost Notifications
 Link your Mattermost channels with the Trello boards you want to see, so you and your team can get notifications about the creation and position update of each card.
 
-![background_1](static/background/background1.png)
+![background1](https://github.com/development-ancient/mattermost_app_trello/blob/master/static/background/background1.png)
 
 ## Manage card creation on Mattermost
 Create new cards from Mattermost (via modal or command), assigning the board and the list to which you want to add the card.
